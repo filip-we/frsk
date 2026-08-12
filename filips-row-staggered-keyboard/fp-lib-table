@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "KeyboardSwitches") (type "KiCad") (uri "/home/filip/git/frsk/kicad_libraries/MX_Only.pretty") (options "") (descr "") (disabled))
+)
